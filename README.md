@@ -38,6 +38,27 @@ quiz-master/
 ## 👨‍💻 Developer
 **Sandy Mohamed**
 
+
+---
+
+## 📸 Project Screenshots
+
+### 1. Start Screen
+![Start Screen](screenshots/01-start-screen.png)
+
+### 2. Category Selection
+![Category Selection](screenshots/02-category-selection.png)
+
+### 3. Difficulty Selection
+![Difficulty Selection](screenshots/03-difficulty-selection.png)
+
+### 4. Quiz Gameplay
+![Quiz Question](screenshots/04-quiz-question.png)
+
+### 5. Answer Feedback
+![Answer Feedback](screenshots/05-answer-feedback.png)
+
+
 ---
 
 © 2026 Quiz Master. All Rights Reserved.
