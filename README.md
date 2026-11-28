@@ -32,7 +32,8 @@ quiz-master/
 ```
 
 ## 🚀 Live Demo
-Coming Soon.
+
+[🌐 Try Quiz Master](https://quiz-master-eight-orcin.vercel.app/)
 
 ## 👨‍💻 Developer
 **Sandy Mohamed**
